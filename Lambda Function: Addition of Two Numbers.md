@@ -1,24 +1,27 @@
 # Lambda Function in Python: Addition of Two Numbers
 
-## 🎯 Aim
-To write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
+## Aim
+To write a Python program that uses a lambda function to add two numbers.
 
-## 🧠 Algorithm
-1. Get two integer inputs from the user.
-2. Use a **lambda function** to define a function `f` that returns `a + b`.
-3. Call the function with the user inputs and print the result.
+## Algorithm
+1. Define a lambda function that takes two arguments and returns their sum.
+2. Read two integers from the user.
+3. Call the lambda function with the inputs.
+4. Print the sum.
 
-## 🧾 Program
-```
-a = int(input())
-b = int(input())
-f = lambda a, b: a + b
-print(f(a, b))
+## Program
+```python
+add = lambda a, b: a + b
+
+first = int(input())
+second = int(input())
+print("Sum:", add(first, second))
 ```
 
 ## Output
-<img width="662" height="112" alt="Screenshot 2026-12-20 165427" src="https://github.com/user-attachments/assets/bc4c4860-25d9-462c-a46c-c834acf44aaa" />
-
+```
+Sum: 20
+```
 
 ## Result
-Thus,the given program is executed Successfully.
+Thus, the program was written and executed successfully, and the required output was obtained.

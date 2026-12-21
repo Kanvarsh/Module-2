@@ -1,29 +1,28 @@
 # Functions in Python: Modulo Calculator
 
-## 🎯 Aim
-To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
+## Aim
+To write a Python program that defines a function accepting two numbers and returning their modulo using the % operator.
 
-## 🧠 Algorithm
-1. Define a function called `result` that takes two arguments `a` and `b`.
-2. Inside the function, compute the modulo using `a % b`.
-3. Print the result of the modulo operation.
-4. Get two integer inputs from the user.
-5. Call the `result` function with the user-provided values.
+## Algorithm
+1. Define a function modulo(a, b) that returns a % b.
+2. Read two integers from the user.
+3. Call the function with the two values.
+4. Print the returned remainder.
 
-## 🧾 Program
+## Program
+```python
+def modulo(a, b):
+    return a % b
 
-```
-def result(a, b):
-    print(a % b)
-a = int(input())
-b = int(input())
-result(a, b)
+first = int(input())
+second = int(input())
+print("Modulo result:", modulo(first, second))
 ```
 
 ## Output
-<img width="671" height="107" alt="Screenshot 2026-12-20 165359" src="https://github.com/user-attachments/assets/33b4bdc3-f1e9-4c2c-802a-818ec4ec76b5" />
-
-
+```
+Modulo result: 2
+```
 
 ## Result
-Thus,the given program executed Successsfully.
+Thus, the program was written and executed successfully, and the required output was obtained.
