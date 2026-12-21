@@ -11,7 +11,7 @@ To write a Python program that checks whether a given number is a palindrome usi
 
 ## Program
 ```python
-num = int(input())
+num = int(input("Enter a number: "))
 temp = num
 rev = 0
 while temp > 0:
@@ -27,6 +27,7 @@ else:
 
 ## Output
 ```
+Enter a number: 12321
 12321 is a palindrome
 ```
 

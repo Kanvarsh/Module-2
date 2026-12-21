@@ -11,7 +11,7 @@ To write a Python program that generates Pascal's Triangle for a given number of
 
 ## Program
 ```python
-rows = int(input())
+rows = int(input("Enter the number of rows: "))
 triangle = []
 for r in range(rows):
     row = [1]
@@ -25,6 +25,7 @@ for r in range(rows):
 
 ## Output
 ```
+Enter the number of rows: 5
     1
    1 1
   1 2 1

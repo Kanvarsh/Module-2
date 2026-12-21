@@ -13,13 +13,15 @@ To write a Python program that uses a lambda function to add two numbers.
 ```python
 add = lambda a, b: a + b
 
-first = int(input())
-second = int(input())
+first = int(input("Enter first number: "))
+second = int(input("Enter second number: "))
 print("Sum:", add(first, second))
 ```
 
 ## Output
 ```
+Enter first number: 12
+Enter second number: 8
 Sum: 20
 ```
 

@@ -14,13 +14,15 @@ To write a Python program that defines a function accepting two numbers and retu
 def modulo(a, b):
     return a % b
 
-first = int(input())
-second = int(input())
+first = int(input("Enter first number: "))
+second = int(input("Enter second number: "))
 print("Modulo result:", modulo(first, second))
 ```
 
 ## Output
 ```
+Enter first number: 17
+Enter second number: 5
 Modulo result: 2
 ```
 
